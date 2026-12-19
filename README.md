@@ -11,9 +11,9 @@ Most software is not an objectively ideal solution to a problem, because almost 
 
 Thus, software development is a long-term, collaborative, and creative process combining learning, experimentation, and human expertise to create and continuously improve solutions to selected problems, specific to a certain context and user group. 
 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
-TODO: Unformatted notes from here
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX  
+TODO: Unformatted notes from here  
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX  
 
 ## Developer experience
  - Engineers should be empowered by their tools, not disenfranchised or replaced
